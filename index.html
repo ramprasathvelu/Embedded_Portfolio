@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ramprasath V, Electronics and Communication Engineering student with experience in embedded systems, electronics prototyping, IoT, edge AI, and digital design.">
+<title>Ramprasath V | Embedded Systems Portfolio</title>
+<link rel="icon" type="image/png" href="assets/r-logo.png">
+<link rel="stylesheet" href="styles.css">
+<script>
+  try {
+    if (localStorage.getItem('portfolio-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+  } catch {}
+</script>
+<script src="main.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap nav">
+<a class="brand" href="#top"><span class="chip" aria-hidden="true">RV</span> Ramprasath V</a>
+<nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="nav-actions"><a class="outline nav-resume" href="assets/RAMPRASATH_V_Embedded_Resume_2026.pdf" target="_blank" rel="noopener">Resume</a><button class="theme-toggle" type="button" aria-pressed="false" hidden><span aria-hidden="true">◐</span> Dark mode</button></div>
+</div></header>
+<main id="main">
+<section class="hero">
+<canvas id="circuit" aria-hidden="true"></canvas>
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="eyebrow"><span class="led" aria-hidden="true"></span> <span class="hero-typed"><span>Embedded systems &amp; IoT</span></span></p>
+<h1>Ramprasath <em>V</em></h1>
+<p class="hero-role">Embedded systems, from circuits to connected devices.</p>
+<p class="intro">I’m an Electronics and Communication Engineering student in Coimbatore. I prototype sensor circuits, develop microcontroller applications, and build connected systems using LoRa and Wi-Fi. My projects and training also cover offline AI on Raspberry Pi and digital design with Verilog.</p>
+<div class="actions"><a class="button primary" href="#projects">Explore projects</a><a class="button outline" href="assets/RAMPRASATH_V_Embedded_Resume_2026.pdf" download>Download resume</a></div>
+</div>
+<figure class="portrait"><div class="portrait-head"><span class="led"></span> <span>COIMBATORE, INDIA</span><span class="head-line"></span></div><img src="assets/profile.jpeg" alt="Portrait of Ramprasath V" width="1254" height="1254" fetchpriority="high"><figcaption><strong>Ramprasath V</strong><span>B.E. Electronics &amp; Communication</span></figcaption></figure>
+</div>
+</section>
+<section class="academic" aria-label="Education and activities">
+<div class="wrap academic-grid">
+<div><p class="eyebrow">Education · B.E. · 2023 – 2027</p><h2>Electronics &amp; Communication Engineering</h2><p>KPR Institute of Engineering and Technology</p></div>
+<p class="grade"><strong>8.57</strong><span>CGPA</span></p>
+<div class="activities"><h3>Beyond coursework</h3><ul><li>Public Relations Officer, IEEE Circuits and Systems Society</li><li>NPTEL coursework in Industry 4.0 and IIoT, microelectronics, and micro- and nanosensors</li></ul></div>
+</div>
+</section>
+<section class="wrap objective" aria-labelledby="objective"><div><p class="eyebrow">Career objective</p><h2 id="objective">Embedded systems &amp; IoT engineering</h2></div><p>I’m seeking an entry-level role building and testing connected devices. I want to help a team bring up new boards, connect sensors, and diagnose faults across hardware and software. My particular interests are low-power wireless systems and on-device AI.</p></section>
+<section class="work" id="projects"><div class="wrap section">
+<p class="eyebrow">Selected work</p><h2>Engineering projects</h2>
+<div class="filters" role="group" aria-label="Filter projects" hidden><button type="button" data-filter="all" aria-pressed="true">All projects</button><button type="button" data-filter="firmware" aria-pressed="false">Firmware</button><button type="button" data-filter="iot" aria-pressed="false">IoT</button><button type="button" data-filter="edge" aria-pressed="false">Edge AI &amp; vision</button></div>
+<p class="sr-only" id="filter-status" role="status"></p>
+<div class="projects">
+<article class="feature project" data-categories="firmware iot edge">
+<div class="feature-copy"><p class="eyebrow">Firmware · IoT <span class="status">In progress</span></p>
+<h3>VitalHop</h3><p class="project-lead">LoRa multi-hop patient monitoring</p>
+<p>I developed ESP32 firmware to read vital signs from sensors and implemented LoRa routing with acknowledgments, retries, and route recovery. The design also explores TinyML-based prioritization and store-and-forward delivery.</p>
+<ul class="tags"><li>ESP32</li><li>LoRa</li><li>TinyML</li></ul><a class="project-link" href="https://github.com/ramprasathvelu/VitalHop" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-3 1-3-1-4-1.5M9 22v-3a3 3 0 0 1 .7-2.1C7 16.6 4 15.5 4 11a4 4 0 0 1 1.2-3A4 4 0 0 1 5.3 4S6.3 3.7 9 5a14 14 0 0 1 6 0c2.7-1.3 3.7-1 3.7-1a4 4 0 0 1 .1 4 4 4 0 0 1 1.2 3c0 4.5-3 5.6-5.7 5.9A3 3 0 0 1 15 19v3"/></svg> GitHub repository</a></div>
+<div class="demo" id="packet-demo" hidden>
+<div class="demo-heading"><strong>Packet routing demo</strong><span>Simulation</span></div>
+<div class="route" aria-hidden="true"><span data-node="sensor"><i></i>Sensor</span><span data-node="relay"><i></i>Relay</span><span data-node="gateway"><i></i>Gateway</span></div>
+<output id="packet-log" role="status">Ready to send a simulated packet.</output>
+<div class="demo-controls"><button type="button" id="send-packet">Send packet</button><label><input type="checkbox" id="drop-packet"> Drop first hop</label></div>
+</div>
+</article>
+<div class="project-grid">
+<article class="project project-card" data-categories="firmware iot"><div class="project-copy"><p class="eyebrow">Firmware · IoT</p><h3>BluePath</h3><p class="project-lead">Indoor navigation without GPS</p><p>Hosted an HTTP server on a Silicon Labs BRD2605A, implemented localization with WiseConnect, and used a QR code to connect visitors to the board’s Wi-Fi access point.</p><ul class="tags"><li>BRD2605A</li><li>WiseConnect</li><li>HTTP</li></ul><a class="project-link" href="https://github.com/ramprasathvelu/BLU-PATH-Embedded-Web-Based-Indoor-Navigation-System" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-3 1-3-1-4-1.5M9 22v-3a3 3 0 0 1 .7-2.1C7 16.6 4 15.5 4 11a4 4 0 0 1 1.2-3A4 4 0 0 1 5.3 4S6.3 3.7 9 5a14 14 0 0 1 6 0c2.7-1.3 3.7-1 3.7-1a4 4 0 0 1 .1 4 4 4 0 0 1 1.2 3c0 4.5-3 5.6-5.7 5.9A3 3 0 0 1 15 19v3"/></svg> GitHub repository</a></div><div class="project-diagram map" aria-hidden="true"><div class="diagram-board"><span>BRD2605A</span><strong>Wi-Fi access point</strong><span>Campus map</span></div></div></article>
+<article class="project project-card" data-categories="edge"><div class="project-copy"><p class="eyebrow">Edge AI</p><h3>Sign Language Interpreter</h3><p class="project-lead">Offline gesture recognition on Raspberry Pi</p><p>Used MediaPipe to extract 21 hand landmarks, trained a Random Forest on 63 features, and deployed offline inference with text-to-speech on Raspberry Pi 4.</p><ul class="tags"><li>Raspberry Pi 4</li><li>MediaPipe</li><li>Random Forest</li></ul><a class="project-link" href="https://github.com/ramprasathvelu/sign-language-interpreter-edge-ai" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-3 1-3-1-4-1.5M9 22v-3a3 3 0 0 1 .7-2.1C7 16.6 4 15.5 4 11a4 4 0 0 1 1.2-3A4 4 0 0 1 5.3 4S6.3 3.7 9 5a14 14 0 0 1 6 0c2.7-1.3 3.7-1 3.7-1a4 4 0 0 1 .1 4 4 4 0 0 1 1.2 3c0 4.5-3 5.6-5.7 5.9A3 3 0 0 1 15 19v3"/></svg> GitHub repository</a></div><div class="project-diagram gesture" aria-hidden="true"><div class="diagram-board"><span>Camera</span><strong>Raspberry Pi 4</strong><span>Speech output</span></div></div></article>
+<article class="project project-card" data-categories="firmware iot"><div class="project-copy"><p class="eyebrow">Firmware · Home automation</p><h3>VoiceHome</h3><p class="project-lead">Offline voice control for appliances</p><p>Connected an AI-Thinker VC-02 to an ESP32 over UART. Wake-word detection and offline voice commands drive relay modules for appliance control.</p><ul class="tags"><li>ESP32</li><li>VC-02</li><li>UART</li></ul></div><div class="project-diagram voice" aria-hidden="true"><div class="diagram-board"><span>VC-02</span><strong>ESP32</strong><span>Relay</span></div></div></article>
+<article class="project project-card" data-categories="edge"><div class="project-copy"><p class="eyebrow">Computer vision</p><h3>Anomaly Detection</h3><p class="project-lead">Restricted-area event detection</p><p>Built a YOLOv8 video pipeline, cross-checked detections against security logs with NLP, and sent alerts over SMS and email. Presented the project at an AICTE-sponsored conference at KPRIET in April 2026.</p><ul class="tags"><li>YOLOv8</li><li>NLP</li><li>Twilio</li></ul><a class="project-link" href="https://github.com/ramprasathvelu/Anamoly_detection" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-3 1-3-1-4-1.5M9 22v-3a3 3 0 0 1 .7-2.1C7 16.6 4 15.5 4 11a4 4 0 0 1 1.2-3A4 4 0 0 1 5.3 4S6.3 3.7 9 5a14 14 0 0 1 6 0c2.7-1.3 3.7-1 3.7-1a4 4 0 0 1 .1 4 4 4 0 0 1 1.2 3c0 4.5-3 5.6-5.7 5.9A3 3 0 0 1 15 19v3"/></svg> GitHub repository</a></div><div class="project-diagram vision" aria-hidden="true"><div class="diagram-board"><span>Video feed</span><strong>YOLOv8</strong><span>SMS / email</span></div></div></article>
+</div></div></div></section>
+<section class="wrap section" id="skills"><p class="eyebrow">Technical skills</p><h2>Technical stack, layer by layer</h2>
+<div class="skills-layout">
+<ol class="skill-list">
+<li class="skill-row"><span class="layer-number" aria-hidden="true">01</span><div><h3>Boards, sensors &amp; peripherals</h3><ul><li>Sensor interfacing</li><li>Data acquisition</li><li>PCB schematics and layouts</li><li>GPIO, ADC, PWM</li><li>UART, SPI, I²C</li></ul></div></li>
+<li class="skill-row"><span class="layer-number" aria-hidden="true">02</span><div><h3>Firmware &amp; real-time systems</h3><ul><li>C and Embedded C</li><li>ESP32, STM32, Arduino</li><li>Timers and interrupts</li><li>RTOS fundamentals</li><li>Keil and Arduino IDE</li></ul></div></li>
+<li class="skill-row"><span class="layer-number" aria-hidden="true">03</span><div><h3>Connectivity &amp; IoT</h3><ul><li>LoRa, Wi-Fi, BLE</li><li>MQTT</li><li>TCP/IP, HTTP</li><li>REST APIs</li><li>AWS IoT Core</li></ul></div></li>
+<li class="skill-row"><span class="layer-number" aria-hidden="true">04</span><div><h3>Edge AI &amp; vision</h3><ul><li>Raspberry Pi 4</li><li>TinyML</li><li>MediaPipe</li><li>OpenCV</li><li>Offline inference</li></ul></div></li>
+<li class="skill-row"><span class="layer-number" aria-hidden="true">05</span><div><h3>Digital design &amp; VLSI</h3><ul><li>Verilog HDL</li><li>RTL simulation and synthesis</li><li>Static timing analysis</li><li>Physical design</li><li>Icarus Verilog, Yosys, OpenSTA, Magic VLSI</li></ul></div></li>
+<li class="skill-row"><span class="layer-number" aria-hidden="true">06</span><div><h3>Application software</h3><ul><li>Python and Java</li><li>Linux and Git</li><li>Object-oriented programming</li><li>Collections and file handling</li><li>Backend debugging</li></ul></div></li>
+</ol>
+<figure class="hardware-visual" role="img" aria-label="Exploded view of a sensor board and processor">
+  <div class="board-stage" aria-hidden="true">
+    <div class="board-model">
+      <div class="board-edge"></div>
+      <div class="board-face"></div>
+      <div class="board-substrate"></div><div class="board-header"></div><div class="board-chip"><span>MCU</span></div>
+    </div>
+  </div>
+
+</figure>
+</div></section>
+<section class="experience" id="experience"><div class="wrap section">
+<p class="eyebrow">Experience</p><h2>Internships &amp; training</h2>
+<div class="experience-track">
+  <div class="experience-stage">
+    <p class="experience-help" hidden>Scroll through the internships or select an indicator.</p>
+    <div class="experience-signal" hidden>
+      <div class="mcu-stage" aria-hidden="true">
+        <div class="mcu-package">
+          <i class="mcu-leads horizontal"></i><i class="mcu-leads vertical"></i>
+          <div class="mcu-lid"><b>MCU</b><span class="mcu-mark">KPRIET</span></div>
+        </div>
+      </div>
+      <div class="experience-indicators" role="group" aria-label="Choose an internship">
+    <button type="button" aria-controls="internship-1" aria-label="Industrial Trainee, KPRIET"><span class="signal-led" aria-hidden="true"></span><span>KPRIET</span></button>
+    <button type="button" aria-controls="internship-2" aria-label="VLSI Design Intern, NIELIT"><span class="signal-led" aria-hidden="true"></span><span>NIELIT</span></button>
+    <button type="button" aria-controls="internship-3" aria-label="Java Programming Intern, Code Alpha"><span class="signal-led" aria-hidden="true"></span><span>Code Alpha</span></button>
+    <button type="button" aria-controls="internship-4" aria-label="Telecom Training Intern, BSNL"><span class="signal-led" aria-hidden="true"></span><span>BSNL</span></button>
+      </div>
+    </div>
+    <div class="experience-panels">
+    <article class="experience-card" id="internship-1">
+      <p class="role-date">Nov – Dec 2025</p>
+      <h3>Industrial Trainee</h3>
+      <p class="role-org">Centre of IoT and PCB Design, KPRIET</p>
+      <ul class="role-work"><li>Built sensor applications on ESP32 and Arduino and explored wireless data acquisition.</li><li>Drafted PCB schematics and layouts at the Centre of IoT and PCB Design in Coimbatore.</li></ul>
+    </article>
+    <article class="experience-card" id="internship-2">
+      <p class="role-date">Dec 2025 – Feb 2026</p>
+      <h3>VLSI Design Intern</h3>
+      <p class="role-org">National Institute of Electronics and Information Technology</p>
+      <ul class="role-work"><li>Simulated Verilog RTL with Icarus Verilog, synthesized it with Yosys, and analyzed timing with OpenSTA.</li><li>Completed physical-design tasks including floorplanning, clock-tree synthesis, routing, and IC layout using Magic VLSI during the remote internship.</li></ul>
+    </article>
+    <article class="experience-card" id="internship-3">
+      <p class="role-date">Apr – Jul 2026</p>
+      <h3>Java Programming Intern</h3>
+      <p class="role-org">Code Alpha</p>
+      <ul class="role-work"><li>Developed Java applications using object-oriented programming, collections, and file handling.</li><li>Debugged backend logic and refined implementations for performance and maintainability during the remote internship.</li></ul>
+    </article>
+    <article class="experience-card" id="internship-4">
+      <p class="role-date">Jun – Jul 2025</p>
+      <h3>Telecom Training Intern</h3>
+      <p class="role-org">BSNL</p>
+      <ul class="role-work"><li>Studied 2G through 5G mobile networks, switching systems, and broadband technologies during training in Kallakurichi.</li><li>Analyzed how time-, frequency-, and wavelength-division multiplexing carry voice and data traffic.</li></ul>
+    </article>
+    </div>
+  </div>
+</div></div></section>
+<section class="wrap section contact" id="contact"><div><p class="eyebrow">Contact</p><h2>Get in touch</h2><p>Open to entry-level opportunities in embedded software, hardware integration, IoT development, and device testing and validation.</p><a class="button outline" href="assets/RAMPRASATH_V_Embedded_Resume_2026.pdf" download>Download resume</a></div>
+<address class="contact-links"><a href="mailto:veluramprasath777@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><strong>Email</strong>veluramprasath777@gmail.com</span></a><a href="tel:+919360878206"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3H4a1 1 0 0 0-1 1 17 17 0 0 0 17 17 1 1 0 0 0 1-1v-3l-5-2-2 2a13 13 0 0 1-7-7l2-2-2-5Z"/></svg><span><strong>Phone</strong>+91 93608 78206</span></a><a href="https://www.linkedin.com/in/ramprasath-v-43337b297/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v6m0-9v.1M12 16v-6m0 2a2 2 0 0 1 4 0v4"/></svg><span><strong>LinkedIn</strong>Ramprasath V</span></a><a href="https://github.com/ramprasathvelu" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-3 1-3-1-4-1.5M9 22v-3a3 3 0 0 1 .7-2.1C7 16.6 4 15.5 4 11a4 4 0 0 1 1.2-3A4 4 0 0 1 5.3 4S6.3 3.7 9 5a14 14 0 0 1 6 0c2.7-1.3 3.7-1 3.7-1a4 4 0 0 1 .1 4 4 4 0 0 1 1.2 3c0 4.5-3 5.6-5.7 5.9A3 3 0 0 1 15 19v3"/></svg><span><strong>GitHub</strong>ramprasathvelu</span></a></address></section>
+</main>
+<footer><div class="wrap"><span>Ramprasath V · Coimbatore, India</span><a href="#top">Back to top</a></div></footer>
+</body></html>
